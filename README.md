@@ -141,7 +141,7 @@ dependencies {
 |---|---|
 | Version format | Use `v4.0.0` |
 | Java 17 required | Set `maven.compiler.release` to 17 or higher |
-| Appium java-client 11 needs Appium server 3 | Upgrade your Appium server (local or cloud) to 3.x |
+| Appium 2 is no longer supported | Update Appium with `npm install -g appium` (on the latest Node.js LTS) |
 | Cucumber 4 and `allure-cucumber4-jvm` are no longer included | Declare them yourself (`cucumber-java`, `cucumber-junit`, `cucumber-core` 4.0.0, `allure-cucumber4-jvm` 2.9.0), or move to Cucumber 7 (see below) |
 | JUnit 4, Hamcrest, AssertJ, jsr305, checker-qual, OkHttp 3, Testcontainers, commons-exec and `selenium-devtools` v85, v130–v132 are no longer included | Declare the ones you use |
 | Appium java-client 11 needs Selenium 4.50+ | Remove Selenium or Selenide version pins, or raise them to 4.54.0 / 7.19.3 |
